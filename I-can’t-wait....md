@@ -1,0 +1,1 @@
+I can’t wait for a diss track on Lisa (who is a rude bitch) https://youtu.be/MDE1buPNqt8
